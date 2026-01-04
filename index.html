@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>JavaScript Tasks 1–45</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        background: #f8f9fa;
+      }
+      .task-card {
+        height: 38vh;
+        overflow-y: auto;
+      }
+      .output {
+        background: #eef2f5;
+        padding: 8px;
+        margin-top: 8px;
+        border-radius: 5px;
+        min-height: 40px;
+        white-space: pre-wrap;
+        font-size: 14px;
+      }
+      input {
+        margin-bottom: 6px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container py-4">
+      <h2 class="text-center mb-4">JavaScript Practice Tasks (1–45)</h2>
+      <div class="row g-3">
+        <!-- 1 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>1. Greeting using var / let / const</h6>
+            <button class="btn btn-sm btn-primary" onclick="task1()">
+              Run
+            </button>
+            <div id="o1" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>2. typeof variables</h6>
+            <button class="btn btn-sm btn-primary" onclick="task2()">
+              Run
+            </button>
+            <div id="o2" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>3. Arithmetic operations</h6>
+            <input
+              id="t3a"
+              type="number"
+              class="form-control form-control-sm"
+              placeholder="Num 1"
+            />
+            <input
+              id="t3b"
+              type="number"
+              class="form-control form-control-sm"
+              placeholder="Num 2"
+            />
+            <button class="btn btn-sm btn-primary" onclick="task3()">
+              Run
+            </button>
+            <div id="o3" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>4. String operations</h6>
+            <input
+              id="t4"
+              class="form-control form-control-sm"
+              placeholder="Enter string"
+            />
+            <button class="btn btn-sm btn-primary" onclick="task4()">
+              Run
+            </button>
+            <div id="o4" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>5. Template literals</h6>
+            <input
+              id="t5n"
+              class="form-control form-control-sm"
+              placeholder="Name"
+            />
+            <input
+              id="t5a"
+              type="number"
+              class="form-control form-control-sm"
+              placeholder="Age"
+            />
+            <button class="btn btn-sm btn-primary" onclick="task5()">
+              Run
+            </button>
+            <div id="o5" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>6. Even or Odd</h6>
+            <input id="t6" type="number" class="form-control form-control-sm" />
+            <button class="btn btn-sm btn-primary" onclick="task6()">
+              Run
+            </button>
+            <div id="o6" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>7. Grade Calculator</h6>
+            <input id="t7" type="number" class="form-control form-control-sm" />
+            <button class="btn btn-sm btn-primary" onclick="task7()">
+              Run
+            </button>
+            <div id="o7" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>8. Day using switch</h6>
+            <input
+              id="t8"
+              type="number"
+              class="form-control form-control-sm"
+              placeholder="1-7"
+            />
+            <button class="btn btn-sm btn-primary" onclick="task8()">
+              Run
+            </button>
+            <div id="o8" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 9 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>9. Leap Year</h6>
+            <input id="t9" type="number" class="form-control form-control-sm" />
+            <button class="btn btn-sm btn-primary" onclick="task9()">
+              Run
+            </button>
+            <div id="o9" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 10 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>10. Age Category</h6>
+            <input
+              id="t10"
+              type="number"
+              class="form-control form-control-sm"
+            />
+            <button class="btn btn-sm btn-primary" onclick="task10()">
+              Run
+            </button>
+            <div id="o10" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 11 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>11. Multiplication Table</h6>
+            <input
+              id="t11"
+              type="number"
+              class="form-control form-control-sm"
+            />
+            <button class="btn btn-sm btn-primary" onclick="task11()">
+              Run
+            </button>
+            <div id="o11" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 12 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>12. Number Pyramid</h6>
+            <input
+              id="t12"
+              type="number"
+              class="form-control form-control-sm"
+            />
+            <button class="btn btn-sm btn-primary" onclick="task12()">
+              Run
+            </button>
+            <div id="o12" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 13 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>13. Sum 1 to N</h6>
+            <input
+              id="t13"
+              type="number"
+              class="form-control form-control-sm"
+            />
+            <button class="btn btn-sm btn-primary" onclick="task13()">
+              Run
+            </button>
+            <div id="o13" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 14 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>14. FizzBuzz</h6>
+            <button class="btn btn-sm btn-primary" onclick="task14()">
+              Run
+            </button>
+            <div id="o14" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 15 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>15. Reverse String</h6>
+            <input id="t15" class="form-control form-control-sm" />
+            <button class="btn btn-sm btn-primary" onclick="task15()">
+              Run
+            </button>
+            <div id="o15" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 16 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>16. Array operations</h6>
+            <button class="btn btn-sm btn-primary" onclick="task16()">
+              Run
+            </button>
+            <div id="o16" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 17 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>17. Largest in Array</h6>
+            <button class="btn btn-sm btn-primary" onclick="task17()">
+              Run
+            </button>
+            <div id="o17" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 18 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>18. Sum & Average</h6>
+            <button class="btn btn-sm btn-primary" onclick="task18()">
+              Run
+            </button>
+            <div id="o18" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 19 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>19. Filter Even Numbers</h6>
+            <button class="btn btn-sm btn-primary" onclick="task19()">
+              Run
+            </button>
+            <div id="o19" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 20 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>20. Check Value Exists</h6>
+            <input
+              id="t20"
+              class="form-control form-control-sm"
+              placeholder="Enter value"
+            />
+            <button class="btn btn-sm btn-primary" onclick="task20()">
+              Run
+            </button>
+            <div id="o20" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 21 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>21. Palindrome Checker</h6>
+            <input id="t21" class="form-control form-control-sm" />
+            <button class="btn btn-sm btn-primary" onclick="task21()">
+              Run
+            </button>
+            <div id="o21" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 22 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>22. Factorial (Recursive & Loop)</h6>
+            <input
+              id="t22"
+              type="number"
+              class="form-control form-control-sm"
+            />
+            <button class="btn btn-sm btn-primary" onclick="task22()">
+              Run
+            </button>
+            <div id="o22" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 23 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>23. Prime Number</h6>
+            <input
+              id="t23"
+              type="number"
+              class="form-control form-control-sm"
+            />
+            <button class="btn btn-sm btn-primary" onclick="task23()">
+              Run
+            </button>
+            <div id="o23" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 24 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>24. Fibonacci</h6>
+            <input
+              id="t24"
+              type="number"
+              class="form-control form-control-sm"
+            />
+            <button class="btn btn-sm btn-primary" onclick="task24()">
+              Run
+            </button>
+            <div id="o24" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 25 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>25. Password Validation</h6>
+            <input id="t25" type="text" class="form-control form-control-sm" />
+            <button class="btn btn-sm btn-primary" onclick="task25()">
+              Run
+            </button>
+            <div id="o25" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 26 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>26. Remove Duplicates</h6>
+            <button class="btn btn-sm btn-primary" onclick="task26()">
+              Run
+            </button>
+            <div id="o26" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 27 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>27. Sort without sort()</h6>
+            <button class="btn btn-sm btn-primary" onclick="task27()">
+              Run
+            </button>
+            <div id="o27" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 28 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>28. Two Sum</h6>
+            <button class="btn btn-sm btn-primary" onclick="task28()">
+              Run
+            </button>
+            <div id="o28" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 29 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>29. 2D Array</h6>
+            <button class="btn btn-sm btn-primary" onclick="task29()">
+              Run
+            </button>
+            <div id="o29" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 30 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>30. Chunk Array</h6>
+            <button class="btn btn-sm btn-primary" onclick="task30()">
+              Run
+            </button>
+            <div id="o30" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 31 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>31. Person Object</h6>
+            <button class="btn btn-sm btn-primary" onclick="task31()">
+              Run
+            </button>
+            <div id="o31" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 32 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>32. Product Total</h6>
+            <button class="btn btn-sm btn-primary" onclick="task32()">
+              Run
+            </button>
+            <div id="o32" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 33 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>33. Grades Object</h6>
+            <button class="btn btn-sm btn-primary" onclick="task33()">
+              Run
+            </button>
+            <div id="o33" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 34 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>34. Deep Copy</h6>
+            <button class="btn btn-sm btn-primary" onclick="task34()">
+              Run
+            </button>
+            <div id="o34" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 35 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>35. Merge Objects</h6>
+            <button class="btn btn-sm btn-primary" onclick="task35()">
+              Run
+            </button>
+            <div id="o35" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 36 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>36. Interactive List</h6>
+            <input id="t36" class="form-control form-control-sm" />
+            <button class="btn btn-sm btn-primary" onclick="task36()">
+              Add
+            </button>
+            <div id="o36" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 37 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>37. Dark / Light Mode</h6>
+            <button class="btn btn-sm btn-primary" onclick="task37()">
+              Toggle
+            </button>
+            <div id="o37" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 38 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>38. Form Validation</h6>
+            <input id="t38" class="form-control form-control-sm" />
+            <button class="btn btn-sm btn-primary" onclick="task38()">
+              Validate
+            </button>
+            <div id="o38" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 39 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>39. Counter</h6>
+            <button onclick="task39(-1)">-</button>
+            <button onclick="task39(1)">+</button>
+            <div id="o39" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 40 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>40. Gallery</h6>
+            <button onclick="task40(-1)">Prev</button>
+            <button onclick="task40(1)">Next</button>
+            <div id="o40" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 41 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>41. Spread & Rest</h6>
+            <button class="btn btn-sm btn-primary" onclick="task41()">
+              Run
+            </button>
+            <div id="o41" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 42 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>42. Destructuring</h6>
+            <button class="btn btn-sm btn-primary" onclick="task42()">
+              Run
+            </button>
+            <div id="o42" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 43 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>43. Map & Set</h6>
+            <button class="btn btn-sm btn-primary" onclick="task43()">
+              Run
+            </button>
+            <div id="o43" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 44 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>44. Promise</h6>
+            <button class="btn btn-sm btn-primary" onclick="task44()">
+              Run
+            </button>
+            <div id="o44" class="output"></div>
+          </div>
+        </div>
+
+        <!-- 45 -->
+        <div class="col-md-6">
+          <div class="card task-card p-3">
+            <h6>45. Fetch API</h6>
+            <button class="btn btn-sm btn-primary" onclick="task45()">
+              Run
+            </button>
+            <div id="o45" class="output"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./day-1.js"></script>
+  </body>
+</html>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>50 JS Mini Tasks</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      section {
+        border: 1px solid #ccc;
+        padding: 15px;
+        margin-bottom: 20px;
+      }
+      button {
+        margin: 5px 0;
+      }
+      .hidden {
+        display: none;
+      }
+      .dark {
+        background: #222;
+        color: #fff;
+      }
+      .box {
+        width: 100px;
+        height: 100px;
+        background: teal;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        background: #333;
+        color: white;
+        padding: 10px;
+      }
+      nav a {
+        color: white;
+        margin-right: 10px;
+        text-decoration: none;
+      }
+      .tab {
+        display: none;
+      }
+      .tab.active {
+        display: block;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+      </nav>
+    </header>
+
+    <!-- 1 -->
+    <section>
+      <h1>Heading</h1>
+      <p>This is a paragraph</p>
+      <img src="https://via.placeholder.com/150" />
+    </section>
+
+    <!-- 2 -->
+    <section>
+      <form id="form1">
+        <input placeholder="Name" />
+        <input placeholder="Email" />
+        <button>Submit</button>
+      </form>
+    </section>
+
+    <!-- 3 -->
+    <section>
+      <button onclick="showAlert()">Show Alert</button>
+    </section>
+
+    <!-- 4 -->
+    <section>
+      <p id="textChange">Old Text</p>
+      <button onclick="changeText()">Change Text</button>
+    </section>
+
+    <!-- 5 -->
+    <section>
+      <p class="colorText">Colored Text</p>
+    </section>
+
+    <!-- 6 -->
+    <section>
+      <button onclick="changeBg()">Change Background</button>
+    </section>
+
+    <!-- 7 -->
+    <section>
+      <input placeholder="Username" />
+      <input type="password" placeholder="Password" />
+    </section>
+
+    <!-- 8 -->
+    <section>
+      <p id="date"></p>
+    </section>
+
+    <!-- 9 -->
+    <section>
+      <p id="togglePara">Toggle Me</p>
+      <button onclick="togglePara()">Hide / Show</button>
+    </section>
+
+    <!-- 10 -->
+    <section>
+      <table border="1">
+        <tr>
+          <th>Name</th>
+          <th>Age</th>
+        </tr>
+        <tr>
+          <td>A</td>
+          <td>20</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- 11 -->
+    <section>
+      <input id="emptyCheck" />
+      <button onclick="checkEmpty()">Check</button>
+    </section>
+
+    <!-- 12 -->
+    <section>
+      <img id="imgChange" src="https://via.placeholder.com/100" />
+      <button onclick="changeImg()">Change Image</button>
+    </section>
+
+    <!-- 13 -->
+    <section>
+      <input id="displayInput" />
+      <p id="displayText"></p>
+    </section>
+
+    <!-- 14 -->
+    <section>
+      <button id="disableBtn" onclick="disableBtn()">Click Me</button>
+    </section>
+
+    <!-- 15 -->
+    <section>
+      <select onchange="showSelect(this.value)">
+        <option>Apple</option>
+        <option>Banana</option>
+      </select>
+      <p id="selectResult"></p>
+    </section>
+
+    <!-- 16 -->
+    <section>
+      <button class="hoverBtn">Hover Me</button>
+    </section>
+
+    <!-- 17 -->
+    <section>
+      <button onclick="count--">-</button>
+      <span id="counter">0</span>
+      <button onclick="count++">+</button>
+    </section>
+
+    <!-- 18 -->
+    <section>
+      <p id="fontText">Resize Me</p>
+      <button onclick="resizeText()">Resize</button>
+    </section>
+
+    <!-- 19 -->
+    <section>
+      <input type="checkbox" onchange="checkBox(this)" />
+    </section>
+
+    <!-- 20 -->
+    <section>
+      <input type="password" id="pwd" />
+      <button onclick="togglePwd()">Show</button>
+    </section>
+
+    <!-- 22 -->
+    <section>
+      <button onclick="console.log('Hello Console')">Console Log</button>
+    </section>
+
+    <!-- 23 -->
+    <section>
+      <form onsubmit="preventSubmit(event)">
+        <button>Submit</button>
+      </form>
+    </section>
+
+    <!-- 24 -->
+    <section>
+      <textarea oninput="countChars(this)"></textarea>
+      <p id="charCount"></p>
+    </section>
+
+    <!-- 27 -->
+    <section style="display: flex; gap: 10px">
+      <div class="box"></div>
+      <div class="box"></div>
+    </section>
+
+    <!-- 28 -->
+    <section>
+      <input id="listItem" />
+      <button onclick="addItem()">Add</button>
+      <ul id="list"></ul>
+    </section>
+
+    <!-- 29 -->
+    <section>
+      <button onclick="openPopup()">Open Popup</button>
+      <div id="popup" class="hidden">
+        Popup <button onclick="closePopup()">X</button>
+      </div>
+    </section>
+
+    <!-- 30 -->
+    <section>
+      <img id="slider" width="150" />
+    </section>
+
+    <!-- 31 -->
+    <section>
+      <input oninput="filterList(this.value)" />
+      <ul id="filterList">
+        <li>Apple</li>
+        <li>Banana</li>
+      </ul>
+    </section>
+
+    <!-- 32 -->
+    <section>
+      <button onclick="saveData()">Save</button>
+      <button onclick="loadData()">Load</button>
+    </section>
+
+    <!-- 33 -->
+    <section>
+      <button onclick="toggleTheme()">Theme</button>
+    </section>
+
+    <!-- 35 -->
+    <section>
+      <button onclick="clickCount()">Click</button>
+      <p id="clicks">0</p>
+    </section>
+
+    <!-- 38 -->
+    <section>
+      <p id="timer"></p>
+    </section>
+
+    <!-- 39 -->
+    <section>
+      <input id="h" placeholder="Height" />
+      <input id="w" placeholder="Weight" />
+      <button onclick="calcBMI()">BMI</button>
+      <p id="bmi"></p>
+    </section>
+
+    <!-- 43 -->
+    <button onclick="scrollToTop()">⬆</button>
+
+    <!-- 45 -->
+    <section>
+      <input type="file" onchange="previewImg(event)" />
+      <img id="preview" width="100" />
+    </section>
+
+    <script src="./day-2.js"></script>
+  </body>
+</html>

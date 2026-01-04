@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>JS Practice – Set 3</title>
+
+    <!-- default favicon -->
+    <link
+      id="favicon"
+      rel="icon"
+      href="https://cdn-icons-png.flaticon.com/512/919/919828.png"
+    />
+
+    <style>
+      body {
+        font-family: Arial;
+        padding: 20px;
+      }
+      section {
+        border: 1px solid #ccc;
+        padding: 15px;
+        margin-bottom: 20px;
+      }
+      .box {
+        width: 100px;
+        height: 100px;
+        background: lightgray;
+      }
+      table,
+      td,
+      th {
+        border: 1px solid black;
+        border-collapse: collapse;
+        padding: 5px;
+      }
+      nav a {
+        margin-right: 10px;
+        cursor: pointer;
+      }
+      .active {
+        color: green;
+        font-weight: bold;
+      }
+      .flex {
+        display: flex;
+        gap: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <section id="welcome"></section>
+
+    <section>
+      <p id="colorPara">Change my color</p>
+      <button onclick="makeRed()">Red</button>
+    </section>
+
+    <section>
+      <input id="clearInput" />
+      <button onclick="clearValue()">Clear</button>
+    </section>
+
+    <section>
+      <p id="year"></p>
+    </section>
+
+    <section>
+      <p id="p1">Paragraph 1</p>
+      <p id="p2">Paragraph 2</p>
+    </section>
+
+    <section>
+      <div id="growBox" class="box"></div>
+      <button onclick="increaseWidth()">Increase width</button>
+    </section>
+
+    <section>
+      <textarea id="charArea" oninput="charTotal()"></textarea>
+      <p id="charCount"></p>
+    </section>
+
+    <section>
+      <form onsubmit="printForm(event)">
+        <input name="name" />
+        <input name="email" />
+        <button>Submit</button>
+      </form>
+    </section>
+
+    <section>
+      <input type="checkbox" onchange="toggleBg(this)" />
+    </section>
+
+    <section>
+      <p id="alignText">Align me</p>
+      <button onclick="alignCenter()">Center</button>
+    </section>
+
+    <section>
+      <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JS</li>
+      </ol>
+    </section>
+
+    <section>
+      <input id="lenInput" />
+      <button onclick="showLen()">Length</button>
+      <p id="lenOut"></p>
+    </section>
+
+    <section>
+      <input id="pwd" type="password" onblur="pwdCheck()" />
+      <p id="pwdMsg"></p>
+    </section>
+
+    <section>
+      <input id="disabledInput" disabled />
+      <button onclick="enableInput()">Enable</button>
+    </section>
+
+    <section>
+      <p class="resize">Text 1</p>
+      <p class="resize">Text 2</p>
+    </section>
+
+    <section>
+      <p id="today"></p>
+    </section>
+
+    <section>
+      <div id="toggleDiv" class="box"></div>
+      <button onclick="toggleDivBg()">Toggle BG</button>
+    </section>
+
+    <section>
+      <input id="showInput" oninput="showInputVal()" />
+      <p id="showPara"></p>
+    </section>
+
+    <section>
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Age</th>
+        </tr>
+        <tr>
+          <td>A</td>
+          <td>20</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <div onmouseleave="mouseLeave()">Hover & leave</div>
+    </section>
+
+    <section>
+      <button onclick="alertSubmit()">Submit</button>
+    </section>
+
+    <section>
+      <p id="underlineText">Underline me</p>
+    </section>
+
+    <section>
+      <textarea id="wordArea" oninput="countWords()"></textarea>
+      <p id="wordCount"></p>
+    </section>
+
+    <section>
+      <button onclick="hideParas()">Hide All Paragraphs</button>
+    </section>
+
+    <section>
+      <input onkeydown="keyPress()" />
+    </section>
+
+    <section>
+      <form onsubmit="return minLenCheck()">
+        <input id="minLen" />
+        <button>Submit</button>
+      </form>
+    </section>
+
+    <section>
+      <button onclick="resetAll()">Reset Inputs</button>
+    </section>
+
+    <section>
+      <button onclick="styleButtons()">Style Buttons</button>
+    </section>
+
+    <section>
+      <select onchange="showSelect(this.value)">
+        <option>Apple</option>
+        <option>Banana</option>
+      </select>
+      <p id="selectOut"></p>
+    </section>
+
+    <section oncontextmenu="rightClick(event)">Right click here</section>
+
+    <section>
+      <input id="ageInput" />
+      <button onclick="saveAge()">Save Age</button>
+      <p id="ageShow"></p>
+    </section>
+
+    <section>
+      <input oninput="onlyLetters(this)" />
+    </section>
+
+    <section>
+      <img id="imgToggle" src="https://via.placeholder.com/100" />
+      <button onclick="toggleImage()">Toggle Image</button>
+    </section>
+
+    <section>
+      <nav>
+        <a onclick="navActive(this)">Home</a>
+        <a onclick="navActive(this)">About</a>
+      </nav>
+    </section>
+
+    <section>
+      <textarea maxlength="20"></textarea>
+    </section>
+
+    <section>
+      <input id="n1" /><input id="n2" />
+      <button onclick="sum()">Sum</button>
+      <p id="sumOut"></p>
+    </section>
+
+    <section>
+      <button onclick="changeFont()">Change Font</button>
+    </section>
+
+    <section>
+      <input id="email" />
+      <button onclick="emailCheck()">Check</button>
+      <p id="emailMsg"></p>
+    </section>
+
+    <section>
+      <button onclick="scrollTop()">Top</button>
+    </section>
+
+    <section>
+      <p id="clock"></p>
+    </section>
+
+    <section>
+      <form onsubmit="return emptyCheck()">
+        <input /><input />
+        <button>Submit</button>
+      </form>
+    </section>
+
+    <section>
+      <table id="hideTable">
+        <tr>
+          <td>Row</td>
+        </tr>
+      </table>
+      <button onclick="toggleTable()">Toggle Table</button>
+    </section>
+
+    <section>Resize window</section>
+
+    <section>
+      <input oninput="toLower(this)" />
+    </section>
+
+    <section>
+      <div id="heightBox" class="box"></div>
+      <button onclick="changeHeight()">Height</button>
+    </section>
+
+    <section>
+      <p id="inputCount"></p>
+    </section>
+
+    <section onmouseup="textSelect()">Select this text</section>
+
+    <section class="flex">
+      <div>Flex 1</div>
+      <div>Flex 2</div>
+    </section>
+
+    <section>
+      <form onsubmit="success(event)">
+        <input />
+        <button>Submit</button>
+        <p id="successMsg"></p>
+      </form>
+    </section>
+
+    <section>
+      <button onclick="changeFavicon()">Change Favicon</button>
+    </section>
+
+    <script src="day-4.js"></script>
+  </body>
+</html>

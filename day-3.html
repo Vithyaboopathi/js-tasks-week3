@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>JS 50 Tasks – Set 2</title>
+    <style>
+      body {
+        font-family: Arial;
+        padding: 20px;
+      }
+      section {
+        border: 1px solid #ccc;
+        padding: 15px;
+        margin-bottom: 20px;
+      }
+      .box {
+        width: 150px;
+        height: 100px;
+        background: lightgray;
+      }
+      .card {
+        border: 1px solid #aaa;
+        padding: 10px;
+        width: 200px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+      }
+      footer {
+        background: #222;
+        color: #fff;
+        padding: 10px;
+      }
+      .hidden {
+        display: none;
+      }
+      .modal {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.5);
+        display: none;
+      }
+      .modal-content {
+        background: white;
+        padding: 20px;
+        margin: 20% auto;
+        width: 200px;
+      }
+      nav a {
+        margin-right: 10px;
+        cursor: pointer;
+      }
+      .active {
+        font-weight: bold;
+        color: green;
+      }
+    </style>
+  </head>
+
+  <body>
+    <section>
+      <h2 id="name">Vithya</h2>
+    </section>
+
+    <section>
+      <button onclick="msg1()">Button 1</button>
+      <button onclick="msg2()">Button 2</button>
+    </section>
+
+    <section>
+      <input id="inputVal" />
+      <button onclick="showValue()">Show</button>
+      <p id="output"></p>
+    </section>
+
+    <section>
+      <div class="box" onmouseenter="hoverBg(this)"></div>
+    </section>
+
+    <section>
+      <form id="resetForm">
+        <input />
+        <input />
+        <button type="button" onclick="resetForm()">Reset</button>
+      </form>
+    </section>
+
+    <section>
+      <img id="toggleImg" src="https://via.placeholder.com/100" />
+      <button onclick="showImg()">Show</button>
+      <button onclick="hideImg()">Hide</button>
+    </section>
+
+    <section>
+      <p id="boldText">Make me bold</p>
+      <button onclick="makeBold()">Bold</button>
+    </section>
+
+    <section>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JS</li>
+      </ul>
+    </section>
+
+    <section>
+      <input oninput="charCount(this)" />
+      <p id="chars"></p>
+    </section>
+
+    <section>
+      <p id="toggleText">Hello</p>
+      <button onclick="toggleText()">Toggle</button>
+    </section>
+
+    <section>
+      <input onfocus="borderColor(this)" />
+    </section>
+
+    <section>
+      <p id="day"></p>
+    </section>
+
+    <section>
+      <input type="checkbox" onchange="enableBtn(this)" />
+      <button id="chkBtn" disabled>Submit</button>
+    </section>
+
+    <section>
+      <p id="fontText">Font Change</p>
+      <button onclick="changeFont()">Change</button>
+    </section>
+
+    <section>
+      <div class="card">Simple Card</div>
+    </section>
+
+    <section>
+      <form onsubmit="return confirmSubmit()">
+        <button>Submit</button>
+      </form>
+    </section>
+
+    <section>
+      <input id="a" oninput="copyValue()" />
+      <input id="b" />
+    </section>
+
+    <section>
+      <p id="clearPara">Clear me</p>
+      <button onclick="clearText()">Clear</button>
+    </section>
+
+    <section>
+      <input id="num" />
+      <button onclick="evenOdd()">Check</button>
+      <p id="eo"></p>
+    </section>
+
+    <section>
+      <select onchange="bgSelect(this.value)">
+        <option value="">Select</option>
+        <option value="pink">Pink</option>
+        <option value="lightblue">Blue</option>
+      </select>
+    </section>
+
+    <section>
+      <input id="str" />
+      <button onclick="strLen()">Length</button>
+      <p id="strlen"></p>
+    </section>
+
+    <section>
+      <button disabled>Disabled</button>
+    </section>
+
+    <section>
+      <p id="multiClass">Classes</p>
+      <button onclick="addClasses()">Add</button>
+    </section>
+
+    <footer>Footer Section</footer>
+
+    <section>
+      <p id="loadMsg"></p>
+    </section>
+
+    <section>
+      <input oninput="onlyNum(this)" />
+    </section>
+
+    <section>
+      <ul id="remList">
+        <li onclick="removeItem(this)">One</li>
+        <li onclick="removeItem(this)">Two</li>
+      </ul>
+    </section>
+
+    <section>
+      <input type="password" oninput="pwdLen(this)" />
+      <p id="pwdErr"></p>
+    </section>
+
+    <section class="grid">
+      <div>1</div>
+      <div>2</div>
+      <div>3</div>
+    </section>
+
+    <section>
+      <p class="styleMe">Change Me</p>
+      <button onclick="styleAll()">Style</button>
+    </section>
+
+    <section>
+      <p id="user"></p>
+    </section>
+
+    <section>
+      <textarea id="vowelText"></textarea>
+      <button onclick="countVowels()">Vowels</button>
+      <p id="vowelCount"></p>
+    </section>
+
+    <section>
+      <button onclick="openModal()">Open Modal</button>
+      <div class="modal" id="modal">
+        <div class="modal-content">
+          Modal <button onclick="closeModal()">X</button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <input id="nums" />
+      <button onclick="sortNums()">Sort</button>
+      <p id="sorted"></p>
+    </section>
+
+    <section>
+      <select onchange="changeImage(this.value)">
+        <option value="100">Image 1</option>
+        <option value="150">Image 2</option>
+      </select>
+      <img id="img" src="https://via.placeholder.com/100" />
+    </section>
+
+    <section>
+      <nav>
+        <a onclick="activeMenu(this)">Home</a>
+        <a onclick="activeMenu(this)">About</a>
+      </nav>
+    </section>
+
+    <section>
+      <input id="p1" type="password" />
+      <input id="p2" type="password" />
+      <button onclick="matchPwd()">Check</button>
+      <p id="match"></p>
+    </section>
+
+    <section>
+      <textarea oninput="limitWarn(this,10)"></textarea>
+      <p id="warn"></p>
+    </section>
+
+    <section id="target" style="margin-top: 500px">Target</section>
+    <button onclick="scrollTo()">Scroll</button>
+
+    <section>
+      <form onsubmit="logInputs(event,this)">
+        <input /><input />
+        <button>Log</button>
+      </form>
+    </section>
+
+    <section>
+      <p id="swap">ON</p>
+      <button onclick="toggleVal()">Toggle</button>
+    </section>
+
+    <section>
+      <h4 onclick="faq(this)">What is JS?</h4>
+      <p class="hidden">JavaScript</p>
+    </section>
+
+    <section>
+      <p oncopy="copyMsg()">Copy me</p>
+    </section>
+
+    <section>
+      <input oninput="upper(this)" />
+    </section>
+
+    <section>
+      <textarea oninput="wordCount(this)"></textarea>
+      <p id="words"></p>
+    </section>
+
+    <section>
+      <input class="all" /><input class="all" />
+      <button onclick="disableAll()">Disable</button>
+    </section>
+
+    <section>
+      <header>Header</header>
+      <section>Section</section>
+      <footer>Footer</footer>
+    </section>
+
+    <section>
+      <form onsubmit="successMsg(event)">
+        <button>Submit</button>
+        <p id="success"></p>
+      </form>
+    </section>
+
+    <script src="day-3.js"></script>
+  </body>
+</html>
