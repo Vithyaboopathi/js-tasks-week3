@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Live JS Tasks</title>
+    <style>
+      body {
+        font-family: Arial;
+        padding: 20px;
+      }
+      section {
+        border: 1px solid #ccc;
+        padding: 12px;
+        margin-bottom: 12px;
+      }
+      .error {
+        color: red;
+      }
+      .success {
+        color: green;
+      }
+      .highlight {
+        border: 2px solid red;
+      }
+      .tooltip {
+        display: none;
+        font-size: 12px;
+      }
+      .active {
+        background: #eef;
+      }
+    </style>
+  </head>
+  <body>
+    <section>
+      <input id="charInput" />
+      <p id="charCount"></p>
+    </section>
+
+    <section>
+      <input id="borderInput" />
+    </section>
+
+    <section>
+      <input id="previewInput" />
+      <p id="previewText"></p>
+    </section>
+
+    <section>
+      <textarea id="limitText" maxlength="50"></textarea>
+      <p id="remaining"></p>
+    </section>
+
+    <section>
+      <input id="emptyCheck" />
+      <p id="emptyError" class="error"></p>
+    </section>
+
+    <section>
+      <input class="required" />
+      <input class="required" />
+      <button id="submitBtn" disabled>Submit</button>
+    </section>
+
+    <section id="mouseArea">
+      <p id="mousePos"></p>
+    </section>
+
+    <section id="scrollSection" style="height: 200px; overflow: auto">
+      <div style="height: 500px">Scroll here</div>
+    </section>
+
+    <section>
+      <input id="emailInput" />
+    </section>
+
+    <section>
+      <input type="password" id="pwd" />
+      <p id="strength"></p>
+    </section>
+
+    <section>
+      <p id="counter"></p>
+    </section>
+
+    <section>
+      <p id="clock"></p>
+    </section>
+
+    <section>
+      <input id="lengthColor" />
+    </section>
+
+    <section>
+      <textarea id="wordArea"></textarea>
+      <p id="wordCount"></p>
+    </section>
+
+    <section>
+      <input id="capsInput" />
+      <p id="capsWarn"></p>
+    </section>
+
+    <section>
+      <input id="upperInput" />
+    </section>
+
+    <section>
+      <input id="focusInput" />
+      <p id="helper" class="tooltip">Helper text</p>
+    </section>
+
+    <section>
+      <input type="range" id="range" />
+      <p id="rangeVal"></p>
+    </section>
+
+    <section>
+      <button id="pressBtn">Press</button>
+    </section>
+
+    <section>
+      <input id="loadInput" />
+      <p id="loading"></p>
+    </section>
+
+    <section>
+      <input id="successInput" />
+      <p id="successMsg"></p>
+    </section>
+
+    <section>
+      <input id="searchText" />
+      <p id="highlightText">JavaScript is awesome</p>
+    </section>
+
+    <section>
+      <input id="limitDisable" />
+      <button id="limitBtn">Action</button>
+    </section>
+
+    <section>
+      <input id="titleInput" />
+    </section>
+
+    <section>
+      <input id="stopInput" />
+      <p id="stopMsg"></p>
+    </section>
+
+    <section>
+      <form id="liveForm">
+        <input required />
+        <input required />
+        <p id="formMsg"></p>
+      </form>
+    </section>
+
+    <section>
+      <input type="file" id="imgInput" />
+      <img id="previewImg" width="100" />
+    </section>
+
+    <section>
+      <input id="filterInput" />
+      <ul id="filterList">
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Orange</li>
+      </ul>
+    </section>
+
+    <section>
+      <input id="autoSave" />
+    </section>
+
+    <section>
+      <p id="status"></p>
+    </section>
+
+    <section>
+      <input type="checkbox" id="checkUI" />
+      <p id="checkText"></p>
+    </section>
+
+    <section>
+      <p id="confirmMsg"></p>
+    </section>
+
+    <section>
+      <p id="timeSpent"></p>
+    </section>
+
+    <section>
+      <input id="speedInput" />
+      <p id="speed"></p>
+    </section>
+
+    <section>Resize window</section>
+
+    <section>
+      <p id="scrollPercent"></p>
+    </section>
+
+    <section>
+      <input type="checkbox" id="toggleField" />
+      <input id="dependent" />
+    </section>
+
+    <section>
+      <span id="hoverMe">Hover me</span>
+      <span id="tip" class="tooltip">Tooltip text</span>
+    </section>
+
+    <section>
+      <input id="multiEvent" />
+      <p id="multi1"></p>
+      <p id="multi2"></p>
+    </section>
+
+    <section>
+      <p id="countdown"></p>
+    </section>
+
+    <section>
+      <input id="suggestInput" />
+      <ul id="suggestions"></ul>
+    </section>
+
+    <section>
+      <input id="instantInvalid" />
+    </section>
+
+    <section>
+      <input id="num1" /><input id="num2" />
+      <p id="calc"></p>
+    </section>
+
+    <section>
+      <button id="lockBtn">Submit</button>
+    </section>
+
+    <section>
+      <p id="lastActivity"></p>
+    </section>
+
+    <section>
+      <p id="tabStatus"></p>
+    </section>
+
+    <section>
+      <input id="unsaved" />
+    </section>
+
+    <section>
+      <button id="reactAll">React</button>
+      <p id="r1"></p>
+      <p id="r2"></p>
+    </section>
+
+    <button><a href="./day-2.html">Day-2</a></button>
+    <button><a href="./day-3.html">Day-3</a></button>
+    <button><a href="./day-4.html">Day-4</a></button>
+    <button><a href="./day-5.html">Day-5</a></button>
+    <button><a href="./day-6.html">Day-6</a></button>
+    <button><a href="./day-7.html">Day-7</a></button>
+    <button><a href="./day-8.html">Day-8</a></button>
+    <button><a href="./day-9.html">Day-9</a></button>
+
+    <script src="day-9.js"></script>
+  </body>
+</html>

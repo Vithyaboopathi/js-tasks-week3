@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>JavaScript Practice – 50 Tasks</title>
+
+    <!-- Meta description (Task 50 will change this dynamically) -->
+    <meta name="description" content="JavaScript Practice Tasks" />
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      section {
+        border: 1px solid #ccc;
+        padding: 15px;
+        margin-bottom: 20px;
+      }
+      h2 {
+        color: #333;
+      }
+      .two-column {
+        display: flex;
+        gap: 20px;
+      }
+      .box {
+        flex: 1;
+        border: 1px solid #aaa;
+        padding: 10px;
+      }
+      .highlight {
+        border: 2px solid red;
+      }
+    </style>
+  </head>
+
+  <body onclick="pageClick()">
+    <h1>JavaScript DOM Tasks (1–50)</h1>
+
+    <!-- 1 -->
+    <section>
+      <h2 id="greeting"></h2>
+    </section>
+
+    <!-- 2 -->
+    <section>
+      <h2>Heading One</h2>
+      <h3>Heading Two</h3>
+      <button onclick="changeHeadingColor()">Change Heading Colors</button>
+    </section>
+
+    <!-- 3 -->
+    <section>
+      <input
+        type="text"
+        onkeydown="enterPressed(event)"
+        placeholder="Press Enter"
+      />
+      <p id="enterMsg"></p>
+    </section>
+
+    <!-- 4 -->
+    <section>
+      <p id="browser"></p>
+    </section>
+
+    <!-- 5 -->
+    <section>
+      <p id="letterSpace">Change my letter spacing</p>
+      <button onclick="changeLetterSpacing()">Change Spacing</button>
+    </section>
+
+    <!-- 6 -->
+    <section id="colorSection">
+      <button onclick="changeSectionBg()">Change Section Background</button>
+    </section>
+
+    <!-- 7 -->
+    <section>
+      <a href="#">Link1</a>
+      <a href="#">Link2</a>
+      <p id="linkCount"></p>
+    </section>
+
+    <!-- 8 -->
+    <section>
+      <input
+        id="reverseInput"
+        oninput="reverseText()"
+        placeholder="Type text"
+      />
+      <p id="reversed"></p>
+    </section>
+
+    <!-- 9 -->
+    <section>
+      <ul id="myList">
+        <li>First</li>
+        <li>Second</li>
+      </ul>
+      <button onclick="hideFirst()">Hide First Item</button>
+    </section>
+
+    <!-- 10 -->
+    <section>
+      <p id="screenSize"></p>
+    </section>
+
+    <!-- 11 -->
+    <section>
+      <p id="directionText">Text Direction</p>
+      <button onclick="toggleDirection()">Toggle Direction</button>
+    </section>
+
+    <!-- 12 -->
+    <section>
+      <input onblur="lostFocus()" placeholder="Blur me" />
+      <p id="blurMsg"></p>
+    </section>
+
+    <!-- 13 -->
+    <section>
+      <p>Para 1</p>
+      <p>Para 2</p>
+      <p>Para 3</p>
+      <button onclick="evenParaColor()">Even Paragraph Color</button>
+    </section>
+
+    <!-- 14 -->
+    <section>
+      <img src="https://via.placeholder.com/50" />
+      <img src="https://via.placeholder.com/50" />
+      <p id="imgCount"></p>
+    </section>
+
+    <!-- 15 -->
+    <section>
+      <p id="toggleText">Toggle Case</p>
+      <button onclick="toggleCase()">Toggle Case</button>
+    </section>
+
+    <!-- 16 -->
+    <section>
+      <form onsubmit="thankYou(event)">
+        <input required />
+        <button>Submit</button>
+      </form>
+      <p id="thanks"></p>
+    </section>
+
+    <!-- 17 -->
+    <section>
+      <div id="borderDiv" style="border: 1px solid black">Border Div</div>
+      <button onclick="changeBorder()">Change Border</button>
+    </section>
+
+    <!-- 18 -->
+    <section>
+      <p id="url"></p>
+    </section>
+
+    <!-- 19 -->
+    <section>
+      <input id="resetMe" />
+      <button onclick="resetOne()">Reset Input</button>
+    </section>
+
+    <!-- 20 -->
+    <section>
+      <p id="wordSpace">Extra word spacing here</p>
+      <button onclick="wordSpacing()">Add Space</button>
+    </section>
+
+    <!-- 21 -->
+    <section>
+      <button onclick="randomBg()">Random Background</button>
+    </section>
+
+    <!-- 22 -->
+    <section>
+      <input oninput="countChars(this)" />
+      <p id="charCount"></p>
+    </section>
+
+    <!-- 23 -->
+    <section>
+      <button onclick="hideInputs()">Hide Inputs</button>
+    </section>
+
+    <!-- 24 -->
+    <p id="clickMsg"></p>
+
+    <!-- 25 -->
+    <section>
+      <header id="myHeader" style="background: #eee">Header</header>
+      <button onclick="changeHeaderHeight()">Change Height</button>
+    </section>
+
+    <!-- 26 -->
+    <section>
+      <input
+        oninput="this.value=this.value.replace(/[^0-9.]/g,'')"
+        placeholder="Only numbers"
+      />
+    </section>
+
+    <!-- 27 -->
+    <section>
+      <input id="copyText" value="Copy me" />
+      <button onclick="copyToClipboard()">Copy</button>
+      <p id="copyMsg"></p>
+    </section>
+
+    <!-- 28 -->
+    <section>
+      <p id="formCount"></p>
+    </section>
+
+    <!-- 29 -->
+    <section>
+      <div class="box">Box</div>
+      <button onclick="toggleBorders()">Toggle Borders</button>
+    </section>
+
+    <!-- 30 -->
+    <section>
+      <p id="lastVisit"></p>
+    </section>
+
+    <!-- 31 -->
+    <section>
+      <ul id="nameList">
+        <li>John</li>
+        <li>Anu</li>
+        <li>Ravi</li>
+      </ul>
+      <button onclick="sortNames()">Sort Names</button>
+    </section>
+
+    <!-- 32 -->
+    <section>
+      <input id="rangeInput" />
+      <button onclick="checkRange()">Check Range</button>
+    </section>
+
+    <!-- 33 -->
+    <section>
+      <button onclick="togglePageDir()">Toggle Page Direction</button>
+    </section>
+
+    <!-- 34 -->
+    <section>
+      <p id="tabMsg"></p>
+    </section>
+
+    <!-- 35 -->
+    <section>
+      <form onsubmit="validateForm(event)">
+        <input class="req" />
+        <input class="req" />
+        <button>Submit</button>
+      </form>
+    </section>
+
+    <!-- 36 -->
+    <section>
+      <div id="removeDiv"><p>Child</p></div>
+      <button onclick="removeChildren()">Remove Children</button>
+    </section>
+
+    <!-- 37 -->
+    <section>
+      <input class="word" />
+      <input class="word" />
+      <p id="wordCount"></p>
+    </section>
+
+    <!-- 38 -->
+    <section>
+      <form id="lockForm">
+        <input />
+      </form>
+      <button onclick="toggleLock()">Lock/Unlock</button>
+    </section>
+
+    <!-- 39 -->
+    <!-- handled via JS -->
+
+    <!-- 40 -->
+    <section>
+      <header>Header</header>
+      <main>Main</main>
+      <footer>Footer</footer>
+    </section>
+
+    <!-- 41 -->
+    <section>
+      <div class="box">Section A</div>
+      <div class="box">Section B</div>
+      <button onclick="toggleSections()">Toggle Sections</button>
+    </section>
+
+    <!-- 42 -->
+    <section>
+      <input oninput="this.value=toTitleCase(this.value)" />
+    </section>
+
+    <!-- 43 -->
+    <section>
+      <button onclick="timeBg()">Time Based BG</button>
+    </section>
+
+    <!-- 44 -->
+    <section>
+      <p id="onlineMsg"></p>
+    </section>
+
+    <!-- 45 -->
+    <section>
+      <input required />
+      <button onclick="highlightRequired()">Highlight Required</button>
+    </section>
+
+    <!-- 46 -->
+    <section>
+      <input type="checkbox" /> <input type="checkbox" />
+      <button onclick="countChecks()">Count Checked</button>
+    </section>
+
+    <!-- 47 -->
+    <section>
+      <button onclick="disableScroll()">Disable Scroll</button>
+    </section>
+
+    <!-- 48 -->
+    <section class="two-column">
+      <div class="box">Left</div>
+      <div class="box">Right</div>
+    </section>
+
+    <!-- 49 -->
+    <p id="copySuccess"></p>
+
+    <!-- 50 -->
+    <button onclick="changeMeta()">Change Meta Description</button>
+
+    <button><a href="./day-2.html">Day-2</a></button>
+    <button><a href="./day-3.html">Day-3</a></button>
+    <button><a href="./day-4.html">Day-4</a></button>
+    <button><a href="./day-5.html">Day-5</a></button>
+    <button><a href="./day-6.html">Day-6</a></button>
+    <button><a href="./day-7.html">Day-7</a></button>
+    <button><a href="./day-8.html">Day-8</a></button>
+    <button><a href="./day-9.html">Day-9</a></button>
+    <script src="./day-6.js"></script>
+  </body>
+</html>

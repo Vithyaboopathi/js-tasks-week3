@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>JS Practice – Tasks 1 to 50</title>
+
+    <link rel="stylesheet" href="style1.css" id="theme" />
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      section {
+        border: 1px solid #ccc;
+        padding: 15px;
+        margin-bottom: 20px;
+      }
+      footer {
+        background: #eee;
+        padding: 10px;
+        text-align: center;
+      }
+      .layout {
+        display: flex;
+        gap: 10px;
+      }
+      .box {
+        flex: 1;
+        border: 1px solid #999;
+        padding: 10px;
+      }
+      .sidebar-layout {
+        display: flex;
+      }
+      .sidebar {
+        width: 200px;
+        background: #ddd;
+        padding: 10px;
+      }
+      .content {
+        flex: 1;
+        padding: 10px;
+      }
+    </style>
+  </head>
+
+  <body ondblclick="doubleClickMsg()">
+    <header id="header">Header</header>
+
+    <section>
+      <h3 id="quote"></h3>
+    </section>
+
+    <section>
+      <button onclick="changeOwnColor(this)">Click Me</button>
+    </section>
+
+    <section>
+      <input onclick="countClicks()" placeholder="Click me" />
+      <p id="clickCount"></p>
+    </section>
+
+    <section>
+      <p id="hour"></p>
+    </section>
+
+    <section>
+      <p id="decorate">Toggle underline</p>
+      <button onclick="toggleUnderline()">Toggle</button>
+    </section>
+
+    <section id="lastSection">
+      <button onclick="changeLastBg()">Change Last Section BG</button>
+    </section>
+
+    <section>
+      <p id="paraCount"></p>
+    </section>
+
+    <section>
+      <input oninput="showLength(this)" />
+      <p id="lengthMsg"></p>
+    </section>
+
+    <section>
+      <ul id="list">
+        <li>A</li>
+        <li>B</li>
+        <li>C</li>
+      </ul>
+      <button onclick="hideLastItem()">Hide Last</button>
+    </section>
+
+    <section>
+      <p id="windowWidth"></p>
+    </section>
+
+    <section>
+      <p id="lineHeight">Line height text</p>
+      <button onclick="changeLineHeight()">Change</button>
+    </section>
+
+    <section>
+      <input onkeydown="numberKey(event)" />
+      <p id="numMsg"></p>
+    </section>
+
+    <section>
+      <a href="#">Link</a>
+      <button onclick="changeLinkFont()">Change Link Font</button>
+    </section>
+
+    <section>
+      <input type="radio" />
+      <input type="radio" />
+      <p id="radioCount"></p>
+    </section>
+
+    <footer id="footer">Footer Content</footer>
+    <button onclick="toggleFooter()">Toggle Footer</button>
+
+    <section>
+      <form onsubmit="return false">
+        <input />
+        <button>Submit Disabled</button>
+      </form>
+    </section>
+
+    <section>
+      <div id="borderDiv">Border Box</div>
+      <button onclick="randomBorder()">Random Border</button>
+    </section>
+
+    <section>
+      <p id="protocol"></p>
+    </section>
+
+    <section>
+      <textarea></textarea>
+      <textarea></textarea>
+      <button onclick="clearTextareas()">Clear</button>
+    </section>
+
+    <section>
+      <p id="transform">Text Transform</p>
+      <button onclick="toggleTransform()">Toggle</button>
+    </section>
+
+    <section>
+      <button onclick="changeHeaderBg()">Header BG</button>
+    </section>
+
+    <section>
+      <p id="liCount"></p>
+    </section>
+
+    <section>
+      <input onkeyup="capsCheck(event)" />
+      <p id="capsMsg"></p>
+    </section>
+
+    <section>
+      <button onclick="hideButtons()">Hide Buttons</button>
+    </section>
+
+    <section>
+      <input oninput="lowercaseOnly(this)" placeholder="lowercase only" />
+    </section>
+
+    <section>
+      <input id="saveText" />
+      <button onclick="saveLocal()">Save</button>
+    </section>
+
+    <section>
+      <p id="visibleCount"></p>
+    </section>
+
+    <section>
+      <button onclick="toggleOutline()">Toggle Outline</button>
+    </section>
+
+    <section>
+      <p id="visitCount"></p>
+    </section>
+
+    <section>
+      <ul id="dupList">
+        <li>a</li>
+        <li>b</li>
+        <li>a</li>
+      </ul>
+      <button onclick="removeDuplicates()">Remove Duplicates</button>
+    </section>
+
+    <section>
+      <input id="year" />
+      <button onclick="checkLeap()">Leap Year?</button>
+    </section>
+
+    <section>
+      <button onclick="switchTheme()">Switch Theme</button>
+    </section>
+
+    <section>
+      <form id="fullForm">
+        <input required />
+        <input required />
+        <button disabled id="submitBtn">Submit</button>
+      </form>
+    </section>
+
+    <section>
+      <button onclick="replaceText()">Replace Paragraph Text</button>
+    </section>
+
+    <section>
+      <textarea class="multi"></textarea>
+      <textarea class="multi"></textarea>
+      <p id="totalChars"></p>
+    </section>
+
+    <section>
+      <button onclick="toggleScroll()">Freeze Scroll</button>
+    </section>
+
+    <section class="layout">
+      <div class="box">One</div>
+      <div class="box">Two</div>
+      <div class="box">Three</div>
+    </section>
+
+    <section>
+      <input />
+      <button onclick="toggleReadonly()">Toggle Readonly</button>
+    </section>
+
+    <section>
+      <input oninput="camelCase(this)" placeholder="camel case" />
+    </section>
+
+    <section>
+      <button onmouseover="highlightHover()">Hover Highlight</button>
+    </section>
+
+    <section>
+      <input id="selectAll" value="Select me" />
+      <button onclick="selectText()">Select</button>
+    </section>
+
+    <section>
+      <p id="disabledCount"></p>
+    </section>
+
+    <section>
+      <table border="1">
+        <tr>
+          <td>Table</td>
+        </tr>
+      </table>
+      <button onclick="toggleTables()">Toggle Tables</button>
+    </section>
+
+    <section class="sidebar-layout">
+      <div class="sidebar">Sidebar</div>
+      <div class="content">Content</div>
+    </section>
+
+    <section>
+      <button onclick="confirmDelete()">Delete Content</button>
+    </section>
+
+    <section>
+      <button onclick="changeLang()">Change Language</button>
+    </section>
+
+    <button><a href="./day-2.html">Day-2</a></button>
+    <button><a href="./day-3.html">Day-3</a></button>
+    <button><a href="./day-4.html">Day-4</a></button>
+    <button><a href="./day-5.html">Day-5</a></button>
+    <button><a href="./day-6.html">Day-6</a></button>
+    <button><a href="./day-7.html">Day-7</a></button>
+    <button><a href="./day-8.html">Day-8</a></button>
+    <button><a href="./day-9.html">Day-9</a></button>
+    <script src="script.js"></script>
+  </body>
+</html>
